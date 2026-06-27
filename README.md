@@ -11,7 +11,4 @@ Passionate about building a career in Artificial Intelligence & Machine Learning
 ### A little about me
 - 🎵 Love listening to music  
 - 🏸 Play badminton  
-- 💡 Believe in learning something new every day  
-
-### Connect with me
-📧 vthanujasree@gmail.com
+- 💡 Believe in learning something new every day
